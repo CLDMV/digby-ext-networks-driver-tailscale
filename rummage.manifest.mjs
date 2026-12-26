@@ -22,7 +22,7 @@
 
 export default {
 	protocol: { version: "1.0" },
-	i18n: { prefix: "networksDriverTailscale" },
+	i18n: { prefix: "networks.driver.tailscale" },
 	// The driver id this package registers: the networks extension accepts it from this package and from nobody else.
 	provides: { "networks.driver": ["tailscale"] },
 	// Mounted and activated before this package, so its register leaf is there.

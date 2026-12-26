@@ -50,6 +50,7 @@
 	},
 	"files": [
 		"src/",
+		"i18n/",
 		"docs/",
 		"rummage.manifest.mjs",
 		"LICENSE",
